@@ -1,0 +1,6 @@
+cd ~
+mkdir discovery_piscine
+cd discovery_piscine
+mkdir module0
+cd module0
+mkdir ex00
